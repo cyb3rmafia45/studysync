@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "textbook-1",
+      "description": "A pile of textbooks on a wooden table.",
+      "imageUrl": "https://picsum.photos/seed/book1/600/400",
+      "imageHint": "textbook"
+    },
+    {
+      "id": "textbook-2",
+      "description": "An open textbook with glasses on top.",
+      "imageUrl": "https://picsum.photos/seed/book2/600/400",
+      "imageHint": "open book"
+    },
+    {
+      "id": "textbook-3",
+      "description": "A student reading a textbook in a library.",
+      "imageUrl": "https://picsum.photos/seed/book3/600/400",
+      "imageHint": "student reading"
+    },
+    {
+      "id": "textbook-4",
+      "description": "A shelf full of old books.",
+      "imageUrl": "https://picsum.photos/seed/book4/600/400",
+      "imageHint": "library shelf"
+    }
+  ]
 }
