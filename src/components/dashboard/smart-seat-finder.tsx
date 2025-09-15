@@ -1,12 +1,12 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useActionState, useEffect } from "react";
+import { useFormStatus } from "react-dom";
 import { getSmartSeatSuggestion } from "@/app/actions";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
-import { Lightbulb, Loader2, ArrowRight, Search, Armchair } from "lucide-react";
-import { useEffect } from "react";
+import { Lightbulb, Loader2, Search, Armchair } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { Label } from "../ui/label";
 
@@ -31,7 +31,7 @@ function SubmitButton() {
 
 export function SmartSeatFinder() {
   const initialState = { message: "", errors: {}, data: undefined };
-  const [state, dispatch] = useFormState(getSmartSeatSuggestion, initialState);
+  const [state, dispatch] = useActionState(getSmartSeatSuggestion, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
